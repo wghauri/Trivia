@@ -1,6 +1,6 @@
 # Python Trivia Quiz
 
-A simple command-line trivia quiz about Python programming.  
+A trivia quiz about Python programming.
 The game randomly selects 5 questions and keeps track of your score.
 
 ## Features
